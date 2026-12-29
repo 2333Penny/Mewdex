@@ -8,9 +8,11 @@
   <img src="examples/intro-zh.png" width="49%" alt="用户说「还是不行」，戴眼镜的猫回复「这次有线索了」。">
 </p>
 
-Mewdex teaches your agent to send cat memes. Keep your model and chat as usual. Your agent still writes code, does research, and solves problems. Sometimes a cat says what your agent is really thinking.
+*Illustrative chats with real stickers. · 本页对话为示意，表情包由喵答实际制作。*
 
-喵答让你的 Agent 学会发表情包。不用换模型，也不用改变聊天习惯。它照常写代码、做研究、帮你解决问题，偶尔用一张猫猫表情包，说出心里的潜台词。
+Mewdex is a skill that lets your existing AI agent reply with cat memes. Keep your model and chat as usual. Your agent still writes code, does research, and solves problems. Sometimes a cat says what your agent is really thinking.
+
+喵答是一款让你的 Agent 学会发猫猫表情包的 Skill。不用换模型，也不用改变聊天习惯。它照常写代码、做研究、帮你解决问题，偶尔用一张猫猫表情包，说出心里的潜台词。
 
 We hope those little surprises brighten your workday.  
 希望这些不经意出现的小猫，能给你的工作日带来一点治愈。
@@ -22,8 +24,6 @@ We hope those little surprises brighten your workday.
 In everyday chats, Mewdex doesn’t add a sticker to every reply. The cat chimes in when there’s a joke to play along with and stays out of the way when you’re working.
 
 日常聊天里，喵答不会每条都配图。有梗可接时，猫猫才来凑个热闹。你专心工作时，它就安静待着，不打扰你。
-
-*Illustrative chats with real Mewdex stickers. · 以下为模拟聊天截图，表情包由喵答实际制作。*
 
 ![A budget question gets a plain answer. A secret party plan gets a wink. · 预算问题只回文字，聊到保密的惊喜派对时，猫猫提醒「低调点」。](examples/chat-surprise.png)
 
