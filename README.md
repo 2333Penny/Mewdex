@@ -3,13 +3,10 @@
 **Sometimes your AI wants to send a meme, too.**  
 **其实，AI 也有想发表情包的时候。**
 
-When your agent says “Of course,” it might already be exhausted.
-
-当你的 Agent 回复你「好的」的时候，其实它已经很累了。
-
-| English | 中文 |
-|:---:|:---:|
-| <img src="examples/H003-en.webp" width="212" alt="I'm fine."> | <img src="examples/H003-zh.webp" width="212" alt="我还能撑"> |
+<p align="center">
+  <img src="examples/intro-en.png" width="49%" alt="The user asks for a quiet example. The cat replies, “I’ll be quiet.”">
+  <img src="examples/intro-zh.png" width="49%" alt="用户说「还是不行」，戴眼镜的猫回复「这次有线索了」。">
+</p>
 
 Mewdex teaches your agent to send cat memes. Keep your model and chat as usual. Your agent still writes code, does research, and solves problems. Sometimes a cat says what your agent is really thinking.
 
@@ -26,16 +23,15 @@ In everyday chats, Mewdex doesn’t add a sticker to every reply. The cat chimes
 
 日常聊天里，喵答不会每条都配图。有梗可接时，猫猫才来凑个热闹。你专心工作时，它就安静待着，不打扰你。
 
-| English | 中文 |
-|:---|:---|
-| **You**　What changed in the budget?<br>**Agent**　Travel went up by ¥2,000. Everything else stayed the same.<br><em>No sticker this time.</em> | **你**　这版预算改了哪几项？<br>**Agent**　差旅费增加了 2,000 元，其他项目没变。<br><em>这轮猫猫没出场。</em> |
-| **You**　What did we name the surprise party plan?<br>**Agent**　We went with `proposal.pdf`.<br><img src="examples/M015-en.png" width="164" alt="Our little secret"> | **你**　惊喜派对的策划案存成什么名字了？<br>**Agent**　用了个很低调的名字，`proposal.pdf`。<br><img src="examples/M015-zh.png" width="164" alt="低调点"> |
-| **You**　I get to leave on time today!<br>**Agent**　See you tomorrow!<br><img src="examples/E055-en.gif" width="164" alt="I'm out!"> | **你**　今天终于能准点下班了！<br>**Agent**　走，明天见！<br><img src="examples/E055-zh.gif" width="164" alt="撤！"> |
-| **You**　Approved. No more edits.<br>**Agent**　Great, I’ve archived it.<br><img src="examples/H027-en.gif" width="164" alt="Totally calm"> | **你**　这版过了，不用再改了。<br>**Agent**　好的，已归档。<br><img src="examples/H027-zh.gif" width="164" alt="内心毫无波澜"> |
+*Illustrative chats with real Mewdex stickers. · 以下为模拟聊天截图，表情包由喵答实际制作。*
 
-These are sample conversations with stickers made on request. Your agent decides when a sticker fits the conversation. Asking for text only or a strict format takes priority.
+![A budget question gets a plain answer. A secret party plan gets a wink. · 预算问题只回文字，聊到保密的惊喜派对时，猫猫提醒「低调点」。](examples/chat-surprise.png)
 
-以上是示例对话，表情包由喵答按需制作。Agent 会根据上下文判断这一轮是否适合配图。你要求纯文字或指定严格格式时，猫猫会跳过这一轮。
+![The final draft is approved just in time to leave work. · 终于过稿，猫猫先装淡定，再准点下班。](examples/chat-approved.png)
+
+Ask for text only or a strict format and Mewdex will skip the sticker.
+
+你要求纯文字或指定严格格式时，猫猫会跳过这一轮。
 
 ## 🌏 Memes that speak your language · 你说什么语言，猫猫就说什么语言
 
@@ -43,15 +39,9 @@ Mewdex captions each meme in the language you’re chatting in. The same sleepy 
 
 你用什么语言聊天，喵答就用什么语言给猫图配字。同一只不想起床的猫，用英语说“5 more minutes”，用中文说「再睡五分钟」，用日语说「あと5分」。
 
-![Sample chats in English, Chinese and Japanese · 中英日示例对话](examples/mewdex-trio.gif)
+![The same sleepy cat asks for five more minutes in three languages. · 同一只猫在英语、中文和日语对话里赖床。](examples/chat-snooze.png)
 
-*Illustrative chats with real, manually requested stickers. · 模拟对话，配图为手动触发的真实成品。*
-
-| English | 中文 | 日本語 |
-|:---:|:---:|:---:|
-| <img src="examples/E076-en.png" width="144" alt="Sure, I believe you"> | <img src="examples/E076-zh.png" width="144" alt="我信"> | <img src="examples/E076-ja.png" width="144" alt="信じるよ"> |
-| <img src="examples/H027-demo-en.gif" width="144" alt="Act normal"> | <img src="examples/H027-demo-zh.gif" width="144" alt="装作很淡定"> | <img src="examples/H027-ja.gif" width="144" alt="平常心"> |
-| <img src="examples/H050-en.png" width="144" alt="5 more minutes"> | <img src="examples/H050-zh.png" width="144" alt="再睡五分钟"> | <img src="examples/ja.png" width="144" alt="あと5分"> |
+![Three more chats in Chinese, English and Japanese · 中英日聊天动图示例](examples/mewdex-trio.gif)
 
 ### 🪶 Lightweight and unobtrusive · 很轻，不打扰
 
@@ -61,14 +51,11 @@ Mewdex uses a local image library and adds the caption on your device. It doesn�
 
 ### 🎛️ You're in control · 随时听你的
 
-| Language · 语言 | One sticker · 来一张 | Pause · 暂停 | Resume · 恢复 | Every reply in this chat · 本会话每轮配图 |
-|---|---|---|---|---|
-| English | Send a cat meme. | Pause automatic stickers. | Resume automatic stickers. | In this chat only, add a Mewdex cat meme to every regular reply. |
-| 中文 | 来张猫图。 | 关闭自动配图。 | 开启自动配图。 | 只在这个会话里，每次正常回复都配一张喵答猫猫表情包。 |
+![Pause automatic stickers, ask for one cat, resume and set a chat preference. · 暂停自动配图、单独索图、恢复及本会话每轮配图。](examples/chat-controls.png)
 
-Pause and resume apply across local installs of the same version. The last column is a request to your agent for this chat. It won’t change the default for other chats. You can still ask for a single sticker while automatic stickers are paused.
+“Pause automatic stickers” and “Resume automatic stickers” apply to the same version across apps on this device. You can still ask for a cat while paused. “Add a cat to every reply in this chat” applies only here.
 
-暂停和恢复会影响本机同版本的喵答。最后一列可以直接发给 Agent，作为当前会话的约定。这个约定只对当前会话生效，不影响其他聊天。暂停自动配图后，也能单独要一张。
+「关闭自动配图」和「开启自动配图」会影响本机同版本的喵答。暂停时仍可说「来张猫图」。想让猫猫常驻，可以说「只在这个会话里，每次正常回复都配一张猫图」。
 
 ### 🔒 Privacy · 关于隐私
 
@@ -80,11 +67,18 @@ Mewdex doesn’t publish your stickers. Your chat client handles messages and at
 
 ## ⚡ Installation · 安装指南
 
-**Send this to your desktop agent · 复制这句话，发给你的 Agent**
+### 1. Install with one message · 一句话安装
 
-> Install Mewdex for this agent using INSTALL.md at https://github.com/2333Penny/Mewdex and send me a cat sticker to test it.
+Send either message to your agent.  
+任选一句，复制给你的 Agent。
 
-> 请按 https://github.com/2333Penny/Mewdex 里的 INSTALL.md 给你自己安装喵答，装好后发张猫图给我看看。
+```text
+Install Mewdex for yourself using INSTALL.md at https://github.com/2333Penny/Mewdex and send me a cat sticker to test it.
+```
+
+```text
+请按 https://github.com/2333Penny/Mewdex 里的 INSTALL.md 给你自己安装喵答，装好后发张猫图给我看看。
+```
 
 Your agent needs to run commands on your computer. If it can’t open GitHub, [download the ZIP](https://github.com/2333Penny/Mewdex/archive/refs/heads/main.zip), extract it and share the folder with your agent. First-time setup downloads 22–28 MB of tools for adding captions. No hook approval is needed.
 
@@ -92,24 +86,11 @@ Agent 需要能在你的电脑上执行命令。如果它打不开 GitHub，请[
 
 [Instructions for agents · 给 Agent 的安装说明](INSTALL.md)
 
-### Doubao Work · 豆包工作
+### 2. Install from a terminal · 终端安装
 
-1. Let Doubao set up the cat pictures and captioning tools on your computer. If it can’t run commands, use the terminal instructions below with `doubao`.  
-   先把上面那句话发给豆包工作。它会把猫图和加字工具放到你的电脑上。如果它不能执行命令，按下方终端说明指定 `doubao`。
-2. Open **插件 · 技能 → 添加 → 上传技能** and select [Mewdex-Doubao.zip](Mewdex-Doubao.zip) from the extracted folder. Only this small instruction file is uploaded.  
-   打开 **插件 · 技能 → 添加 → 上传技能**，选择解压目录里的 **Mewdex-Doubao.zip**，不用再解压。这个小包只告诉豆包怎么调用本机工具，不含图库。
-3. After the security check, open **管理 → 技能 → 个人** and check that **Miaoda Ambient** is on. In a new chat, select **本地电脑** and ask “Send me a Mewdex cat sticker.”  
-   安全检测完成后，在 **管理 → 技能 → 个人** 中确认 **Miaoda Ambient** 已开启。新开聊天，选择 **本地电脑**，说「喵答，发张猫图」。
+If your agent has already installed Mewdex, skip to section 3. Otherwise, [download the ZIP](https://github.com/2333Penny/Mewdex/archive/refs/heads/main.zip), extract it and open a terminal in the folder containing `miaoda-ambient`.
 
-If you see a gray placeholder, ask “Resend the original as an image attachment using its full local path.” To update only the skill instructions, choose **… → 替换** next to Miaoda Ambient and select the new ZIP.
-
-如果只看到灰色占位，试着说「请用本地绝对路径把刚才的原图作为图片附件再发一次」。如果只更新技能说明，点 Miaoda Ambient 旁的 **… → 替换**，选择新版 Mewdex-Doubao.zip 即可。
-
-### Terminal installation · 终端安装
-
-Open a terminal in the folder containing `miaoda-ambient`. If exactly one agent is detected, setup selects it automatically.
-
-在能看到 `miaoda-ambient` 文件夹的目录打开终端。如果只检测到一个 Agent，安装程序会自动选中它。
+如果 Agent 已经装好，直接看第 3 节。手动安装时，[下载 ZIP](https://github.com/2333Penny/Mewdex/archive/refs/heads/main.zip) 并解压，在能看到 `miaoda-ambient` 文件夹的目录打开终端。
 
 **macOS**
 
@@ -123,17 +104,22 @@ sh ./miaoda-ambient/setup.sh install
 .\miaoda-ambient\setup.ps1 install
 ```
 
-To select a client, append its ID. For Doubao Work, end the command with `install doubao`. Use an ID if setup detects multiple agents or none.
+Setup selects the only agent it detects. If it finds several or none, append the ID below, for example `install claude`.
 
-要指定客户端，在命令末尾加上对应代号。例如豆包工作用 `install doubao`。检测到多个或没有检测到客户端时，也用这种方式。
+只检测到一个 Agent 时会自动选中。检测到多个或没有检测到时，在命令末尾加上下面的代号，例如把 `install` 改为 `install claude`。
 
-| Agent | ID · 代号 | Next step · 下一步 |
+### 3. Using Mewdex in each agent · 不同 Agent 怎么用
+
+| Agent | ID · 代号 | Get started · 首次使用 |
 |---|---|---|
-| Codex | `codex` | Try a new chat · 新开聊天索要猫图 |
-| Claude Code | `claude` | Try a new chat · 新开聊天索要猫图 |
-| Qwen Work · 千问办公国内版 | `qwen` | Enable the skill · 在客户端启用技能 |
-| Doubao Work · 豆包工作 | `doubao` | Import Mewdex-Doubao.zip · 按上方步骤导入小包 |
-| WorkBuddy | `workbuddy` | Import [Mewdex-Skill.zip](Mewdex-Skill.zip) · 在技能页导入含图库的技能包 |
+| Codex | `codex` | Open a new chat · 新开聊天即可使用 |
+| Claude Code | `claude` | Start a new session · 新开会话即可使用 |
+| Qwen Work · 千问办公国内版 | `qwen` | Enable Mewdex in Skills · 在技能页启用喵答 |
+| Doubao Work · 豆包工作 | `doubao` | Import [Mewdex-Doubao.zip](Mewdex-Doubao.zip) · 上传技能，选择「本地电脑」 |
+| WorkBuddy | `workbuddy` | Import [Mewdex-Skill.zip](Mewdex-Skill.zip) · 在技能页上传含图库的技能包 |
+
+Try “Send me a Mewdex cat sticker.”  
+试着说「喵答，发张猫图给我看看」。
 
 [Full setup and removal guide · 完整安装与卸载指南](miaoda-ambient/README.md)
 
