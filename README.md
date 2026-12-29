@@ -35,13 +35,11 @@ Ask for text only or a strict format and Mewdex will skip the sticker.
 
 ## 🌏 Memes that speak your language · 你说什么语言，猫猫就说什么语言
 
-Mewdex captions each meme in the language you’re chatting in. The same sleepy cat asks for “5 more minutes” in English, “再睡五分钟” in Chinese, and “あと5分” in Japanese.
+Mewdex captions each meme in the language you’re chatting in.
 
-你用什么语言聊天，喵答就用什么语言给猫图配字。同一只不想起床的猫，用英语说“5 more minutes”，用中文说「再睡五分钟」，用日语说「あと5分」。
+你用什么语言聊天，喵答就用什么语言给猫图配字。
 
-![The same sleepy cat asks for five more minutes in three languages. · 同一只猫在英语、中文和日语对话里赖床。](examples/chat-snooze.png)
-
-![Three more chats in Chinese, English and Japanese · 中英日聊天动图示例](examples/mewdex-trio.gif)
+![Three chats in Chinese, English and Japanese · 中英日聊天动图示例](examples/mewdex-trio.gif)
 
 ### 🪶 Lightweight and unobtrusive · 很轻，不打扰
 
