@@ -198,6 +198,9 @@ def manage(action,host):
     if install and manual_only:
         print('Codex · AGENTS.override.md 已生效。仅安装技能，未启用自动配图，未修改指令。请新开聊天点名喵答。 Manual only.')
         return
+    if install and EDITION=='rc5':
+        print(host, '安装完成。请按 SKILL.md 在确认回复配一张猫图，遵守暂停和拒图规则。',backup)
+        return
     print(host, '安装完成，请新开聊天试猫' if install else '已移至备份',backup)
 
 
