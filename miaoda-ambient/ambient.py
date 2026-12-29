@@ -166,6 +166,12 @@ def record(folder, result):
 def run(cmd,*args,cfg=None,sid=None,turn_id=None):
     if cfg is None:
         cfg = read(ROOT/'local.json')
+    if cmd=='resident' and not args:
+        sid = sid or os.getenv('CODEX_THREAD_ID') or os.getenv('CODEX_SESSION_ID')
+        bound = cfg.get('install_thread')
+        if not sid or not bound:
+            return 'UNKNOWN'
+        return 'YES' if hashlib.sha256(sid.encode()).hexdigest()==bound else 'NO'
     data = Path(cfg['cache'])
     data.mkdir(mode=0o700,exist_ok=True)
     if data.is_symlink() or (os.name=='nt' and os.path.isjunction(data)) or (

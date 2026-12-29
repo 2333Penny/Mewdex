@@ -29,9 +29,9 @@ In everyday chats, Mewdex doesn’t add a sticker to every reply. The cat chimes
 
 ![The final draft is approved just in time to leave work. · 终于过稿，猫猫先装淡定，再准点下班。](examples/chat-approved.png)
 
-Mewdex asks your agent to include a sticker when installation succeeds, when you discuss Mewdex (including follow-ups) or cat memes, when you call your agent “kitty,” or when you ask for a sticker. Text-only requests and strict formats take priority.
+Install Mewdex in a chat and your agent will be asked to include a sticker with every reply there, even if you change topics. In other chats, expect a cat when discussing Mewdex or cat memes, calling your agent “kitty,” or requesting a sticker. Text-only requests and strict formats take priority.
 
-安装成功、讨论喵答（包括接着上文追问）、聊猫咪表情包、叫它「猫猫」或直接要图时，喵答都会要求 Agent 配一张。你要求纯文字或指定严格格式时，猫猫会跳过这一轮。
+在哪条聊天里装好喵答，猫猫就在哪条聊天里常驻，从安装确认开始，每轮都配一张，换话题也一样。其他聊天里，讨论喵答（含追问）、聊猫咪表情包、叫它「猫猫」或直接要图时也会要求配图。你要求纯文字或指定严格格式时，猫猫会跳过这一轮。
 
 ## 🌏 Memes that speak your language · 你说什么语言，猫猫就说什么语言
 
@@ -121,9 +121,9 @@ Try “Send me a Mewdex cat sticker.”
 
 [Full setup and removal guide · 完整安装与卸载指南](miaoda-ambient/README.md)
 
-We tested Codex and Doubao Work on macOS. Your agent decides when to use Mewdex, so a new chat may start with text alone. Windows and other clients still need end-to-end testing.
+A standalone terminal install has no installation chat. Without a stable chat ID, the rule lasts only while the agent remembers the installation. We tested Codex and Doubao Work on macOS. Your agent decides when to use Mewdex, so a new chat may start with text alone. Windows and other clients still need end-to-end testing.
 
-我们在 macOS 上实测了 Codex 和豆包工作。是否调用喵答由 Agent 判断，新会话第一条可能只回文字。Windows 和其他客户端仍待完整实测。
+独立终端安装不绑定聊天。客户端没有稳定会话标识时，常驻依赖对话记忆。我们在 macOS 上实测了 Codex 和豆包工作。是否调用喵答由 Agent 判断，新会话第一条可能只回文字。Windows 和其他客户端仍待完整实测。
 
 <a id="credits"></a>
 

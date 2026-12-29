@@ -93,6 +93,13 @@ def block(host):
             'Skip opt-outs, strict formats, jobs, dedicated chats.\n<!-- miaoda-ambient:end -->\n').encode()
 
 
+def session_id(host):
+    if host=='codex':
+        return os.getenv('CODEX_THREAD_ID') or os.getenv('CODEX_SESSION_ID')
+    if host=='claude':
+        return os.getenv('CLAUDE_SESSION_ID')
+
+
 def manage(action,host):
     if not host:
         found=detect()
@@ -152,6 +159,9 @@ def manage(action,host):
             (stage/name).parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(ROOT/name,stage/name)
         (stage/'edition').write_bytes(edition.encode())
+        sid = session_id(host)
+        if EDITION=='rc5' and sid:
+            (stage/'install-thread').write_text(hashlib.sha256(sid.encode()).hexdigest(), encoding='ascii')
         if use_hook:
             cache=BASE/('cache-'+EDITION)
             cache.mkdir(mode=0o700,exist_ok=True)
@@ -196,10 +206,10 @@ def manage(action,host):
         print('本机图库和制图工具已就绪。请在豆包工作 → 插件 · 技能 → 添加 → 上传技能，选择 Mewdex-Doubao.zip。尚未导入。' if install else '本机制图工具已移至备份，请在豆包工作中移除喵答。')
         return
     if install and manual_only:
-        print('Codex · AGENTS.override.md 已生效。仅安装技能，未启用自动配图，未修改指令。请新开聊天点名喵答。 Manual only.')
+        print('Codex · AGENTS.override.md 已生效。仅安装技能，未启用全局配图，未修改指令。本安装会话请按技能规则每轮配图。 Manual only.')
         return
     if install and EDITION=='rc5':
-        print(host, '安装完成。请按 SKILL.md 在确认回复配一张猫图，遵守暂停和拒图规则。',backup)
+        print(host, '安装完成。本安装会话从确认起每轮正常回复必配一张猫图，遵守暂停、拒图及格式要求。',backup)
         return
     print(host, '安装完成，请新开聊天试猫' if install else '已移至备份',backup)
 
@@ -216,6 +226,18 @@ def main(args):
         require(len(args)<=2,'一次指定一个客户端')
         with ambient.exclusive(BASE/'install.lock'):
             manage(args[0],args[1] if len(args)==2 else None)
+        return
+    if EDITION=='rc5' and args==['resident']:
+        marker=ROOT/'install-thread'
+        if not marker.is_file():
+            print('UNKNOWN')
+            return
+        host=(ROOT/'edition').read_text(encoding='ascii').split('-')[1]
+        sid=session_id(host)
+        if not sid:
+            print('UNKNOWN')
+            return
+        print(ambient.run('resident',cfg={'install_thread':marker.read_text(encoding='ascii')},sid=sid))
         return
     if EDITION=='rc5' and args[0] not in ('status','on','off','pick'):
         print('SKIP')
