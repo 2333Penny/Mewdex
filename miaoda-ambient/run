@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case $(uname -m) in
+  arm64) key=mac-arm64 ;;
+  x86_64) key=mac-x64 ;;
+  *) exit 1 ;;
+esac
+exec "$HOME/.mewdex/rc1-$key/python/bin/python3" -I -B -X utf8 "$(dirname "$0")/entry.py" "$@"

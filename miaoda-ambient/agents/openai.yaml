@@ -1,0 +1,5 @@
+interface:
+  display_name: "喵答 · 全局低频配图"
+  short_description: "保留原语气，在合适时给普通回复配一张带短句的猫图"
+policy:
+  allow_implicit_invocation: true
